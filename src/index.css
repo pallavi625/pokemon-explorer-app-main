@@ -1,0 +1,278 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  /* Dark mode transition */
+  html {
+    transition: background-color 0.3s ease;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+@layer components {
+  /* Pokemon Type Backgrounds */
+  .bg-type-normal {
+    @apply bg-poke-normal text-white;
+  }
+
+  .bg-type-fire {
+    @apply bg-poke-fire text-white;
+  }
+
+  .bg-type-water {
+    @apply bg-poke-water text-white;
+  }
+
+  .bg-type-grass {
+    @apply bg-poke-grass text-white;
+  }
+
+  .bg-type-electric {
+    @apply bg-poke-electric text-black;
+  }
+
+  .bg-type-ice {
+    @apply bg-poke-ice text-black;
+  }
+
+  .bg-type-fighting {
+    @apply bg-poke-fighting text-white;
+  }
+
+  .bg-type-poison {
+    @apply bg-poke-poison text-white;
+  }
+
+  .bg-type-ground {
+    @apply bg-poke-ground text-black;
+  }
+
+  .bg-type-flying {
+    @apply bg-poke-flying text-white;
+  }
+
+  .bg-type-psychic {
+    @apply bg-poke-psychic text-white;
+  }
+
+  .bg-type-bug {
+    @apply bg-poke-bug text-white;
+  }
+
+  .bg-type-rock {
+    @apply bg-poke-rock text-white;
+  }
+
+  .bg-type-ghost {
+    @apply bg-poke-ghost text-white;
+  }
+
+  .bg-type-dragon {
+    @apply bg-poke-dragon text-white;
+  }
+
+  .bg-type-dark {
+    @apply bg-poke-dark text-white;
+  }
+
+  .bg-type-steel {
+    @apply bg-poke-steel text-black;
+  }
+
+  .bg-type-fairy {
+    @apply bg-poke-fairy text-black;
+  }
+
+  /* Card/container styling */
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden transition-colors;
+  }
+
+  /* Input styling */
+  .input {
+    @apply border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 rounded-md;
+    @apply focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500;
+  }
+
+  /* Button styling */
+  .btn {
+    @apply px-4 py-2 rounded-md transition-colors focus:outline-none focus:ring-2;
+  }
+
+  .btn-primary {
+    @apply bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-700 hover:bg-gray-300 focus:ring-gray-500 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600;
+  }
+}
+
+/* Pokemon Type Colors */
+.bg-poke-normal {
+  background-color: #A8A878;
+}
+
+.bg-poke-fire {
+  background-color: #F08030;
+}
+
+.bg-poke-water {
+  background-color: #6890F0;
+}
+
+.bg-poke-grass {
+  background-color: #78C850;
+}
+
+.bg-poke-electric {
+  background-color: #F8D030;
+}
+
+.bg-poke-ice {
+  background-color: #98D8D8;
+}
+
+.bg-poke-fighting {
+  background-color: #C03028;
+}
+
+.bg-poke-poison {
+  background-color: #A040A0;
+}
+
+.bg-poke-ground {
+  background-color: #E0C068;
+}
+
+.bg-poke-flying {
+  background-color: #A890F0;
+}
+
+.bg-poke-psychic {
+  background-color: #F85888;
+}
+
+.bg-poke-bug {
+  background-color: #A8B820;
+}
+
+.bg-poke-rock {
+  background-color: #B8A038;
+}
+
+.bg-poke-ghost {
+  background-color: #705898;
+}
+
+.bg-poke-dragon {
+  background-color: #7038F8;
+}
+
+.bg-poke-dark {
+  background-color: #705848;
+}
+
+.bg-poke-steel {
+  background-color: #B8B8D0;
+}
+
+.bg-poke-fairy {
+  background-color: #EE99AC;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-gray-800;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-gray-600;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500 dark:bg-gray-500;
+}
+
+/* Root variables */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 240 10% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 10% 3.9%;
+  --primary: 240 5.9% 10%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 240 4.8% 95.9%;
+  --secondary-foreground: 240 5.9% 10%;
+  --muted: 240 4.8% 95.9%;
+  --muted-foreground: 240 3.8% 46.1%;
+  --accent: 240 4.8% 95.9%;
+  --accent-foreground: 240 5.9% 10%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 5.9% 90%;
+  --input: 240 5.9% 90%;
+  --ring: 240 5.9% 10%;
+  --radius: 0.5rem;
+  --chart-1: 12 76% 61%;
+  --chart-2: 173 58% 39%;
+  --chart-3: 197 37% 24%;
+  --chart-4: 43 74% 66%;
+  --chart-5: 27 87% 67%;
+}
+
+.dark {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  --card: 240 10% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 240 10% 3.9%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 240 5.9% 10%;
+  --secondary: 240 3.7% 15.9%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 240 3.7% 15.9%;
+  --muted-foreground: 240 5% 64.9%;
+  --accent: 240 3.7% 15.9%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 3.7% 15.9%;
+  --input: 240 3.7% 15.9%;
+  --ring: 240 4.9% 83.9%;
+  --chart-1: 220 70% 50%;
+  --chart-2: 160 60% 45%;
+  --chart-3: 30 80% 55%;
+  --chart-4: 280 65% 60%;
+  --chart-5: 340 75% 55%;
+}
+
+/* Loader Animation */
+@keyframes pokeballSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.pokeball-loader {
+  animation: pokeballSpin 1.5s infinite;
+}
